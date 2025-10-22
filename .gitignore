@@ -1,0 +1,78 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE and editor settings
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# TensorFlow artifacts
+checkpoints/
+runs/
+events.out.tfevents.*
+saved_model/
+*.pb
+*.h5
+*.tflite
+
+# Model weights and large data
+*.ckpt
+*.ckpt.*
+*.pbtxt
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# OpenCV-related data (e.g. cascades, generated frames)
+*.xml
+frames/
+captures/
+videos/
+output/
+temp/
+
+# Dataset folders and large files
+data/
+datasets/
+*.csv
+*.tsv
+*.zip
+*.json
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.mp4
+*.avi
+
+# Environment and credentials
+.env
+*.env
+secrets.json
+
