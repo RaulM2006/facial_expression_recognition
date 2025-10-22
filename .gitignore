@@ -1,15 +1,15 @@
-# Python bytecode
+# Python cache and compiled files
 __pycache__/
 *.py[cod]
 *.pyo
 
 # Virtual environments
+.venv/
 venv/
 env/
-.venv/
 ENV/
 
-# IDE and editor settings
+# IDE files
 .idea/
 .vscode/
 
@@ -17,61 +17,31 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Logs and temp files
+# Logs
 *.log
 *.tmp
 *.bak
 
-# Build and distribution
+# Build/dist
 build/
 dist/
 *.egg-info/
 .eggs/
 
-# Jupyter notebooks
+# Jupyter
 .ipynb_checkpoints/
 
-# TensorFlow artifacts
-checkpoints/
-runs/
-events.out.tfevents.*
-saved_model/
-*.pb
-*.h5
-*.tflite
-
-# Model weights and large data
-*.ckpt
-*.ckpt.*
-*.pbtxt
-*.pkl
-*.joblib
-*.npy
-*.npz
-
-# OpenCV-related data (e.g. cascades, generated frames)
-*.xml
-frames/
-captures/
-videos/
-output/
-temp/
-
-# Dataset folders and large files
+# Data and large files
 data/
-datasets/
 *.csv
 *.tsv
 *.zip
 *.json
-*.jpg
-*.jpeg
-*.png
-*.bmp
-*.mp4
-*.avi
 
-# Environment and credentials
+# Model weights (optional if you want to track only trained final model)
+# models/*.h5
+
+# Environment variables and credentials
 .env
 *.env
 secrets.json
